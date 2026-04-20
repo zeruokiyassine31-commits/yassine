@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anker Zolo 20W | شاحن سريع وآمن</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#0a0a0a;
+  --white:#ffffff;
+  --gray-50:#f9f9f9;
+  --gray-100:#f2f2f2;
+  --gray-200:#e5e5e5;
+  --gray-400:#aaaaaa;
+  --gray-600:#666;
+  --gray-800:#333;
+  --blue:#0066ff;
+  --blue-dark:#0052cc;
+  --green:#16a34a;
+  --green-light:#f0fdf4;
+  --red:#dc2626;
+  --orange:#ea580c;
+  --yellow:#f59e0b;
+  --radius:8px;
+  --radius-lg:12px;
+}
+body{font-family:'Tajawal',sans-serif;background:#fff;color:var(--black);direction:rtl}
+
+/* ANNOUNCEMENT BAR */
+.ann-bar{background:var(--black);color:#fff;text-align:center;padding:9px 16px;font-size:13px;font-weight:500;letter-spacing:0.3px}
+.ann-bar span{color:#f59e0b}
+
+/* HEADER */
+header{border-bottom:1px solid var(--gray-200);padding:0 32px;height:60px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#fff;z-index:100}
+.logo{font-size:20px;font-weight:800;letter-spacing:-0.5px;color:var(--black)}
+.logo span{color:var(--blue)}
+.header-badges{display:flex;gap:12px}
+.hbadge{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--gray-600)}
+.hbadge svg{width:15px;height:15px;flex-shrink:0}
+
+/* BREADCRUMB */
+.breadcrumb{padding:10px 32px;font-size:12px;color:var(--gray-400);border-bottom:1px solid var(--gray-100)}
+.breadcrumb a{color:var(--gray-400);text-decoration:none}
+.breadcrumb a:hover{color:var(--black)}
+.breadcrumb span{margin:0 5px}
+
+/* PRODUCT SECTION */
+.product-wrap{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:1200px;margin:0 auto;padding:24px 32px 48px}
+
+/* GALLERY */
+.gallery{padding-left:32px}
+.main-img{width:100%;aspect-ratio:1;background:#f4f2ef;border-radius:var(--radius-lg);overflow:hidden;position:relative;margin-bottom:12px}
+.main-img img{width:100%;height:100%;object-fit:cover}
+.img-badge{position:absolute;top:12px;right:12px;background:var(--black);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:4px;letter-spacing:0.5px}
+.thumbs{display:flex;gap:8px}
+.thumb{width:72px;height:72px;border-radius:6px;overflow:hidden;border:2px solid transparent;cursor:pointer;background:#f4f2ef;flex-shrink:0;transition:border-color 0.15s}
+.thumb.active{border-color:var(--black)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+
+/* PRODUCT INFO */
+.product-info{padding-right:0}
+.brand-tag{font-size:11px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px}
+.product-title{font-size:26px;font-weight:800;line-height:1.25;letter-spacing:-0.5px;margin-bottom:10px;color:var(--black)}
+.product-sub{font-size:14px;color:var(--gray-600);margin-bottom:14px;line-height:1.6}
+.rating-row{display:flex;align-items:center;gap:8px;margin-bottom:16px}
+.stars{color:var(--yellow);font-size:15px}
+.reviews-count{font-size:13px;color:var(--gray-600);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.price-block{background:var(--gray-50);border:1px solid var(--gray-200);border-radius:var(--radius-lg);padding:16px 18px;margin-bottom:18px}
+.price-label{font-size:12px;color:var(--gray-600);margin-bottom:4px}
+.price-row{display:flex;align-items:baseline;gap:10px}
+.price-main{font-size:28px;font-weight:800;color:var(--black)}
+.price-unit{font-size:14px;color:var(--gray-600)}
+.price-note{font-size:12px;color:var(--gray-600);margin-top:5px}
+.divider{border:none;border-top:1px solid var(--gray-200);margin:18px 0}
+
+/* COLOR OPTIONS */
+.opt-label{font-size:13px;font-weight:700;margin-bottom:8px}
+.colors-row{display:flex;gap:8px;margin-bottom:16px}
+.cswatch{width:32px;height:32px;border-radius:50%;cursor:pointer;border:2px solid transparent;position:relative;transition:transform 0.15s}
+.cswatch.active::after{content:'';position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--black)}
+.cswatch:hover{transform:scale(1.1)}
+
+/* QTY */
+.qty-row{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qty-label{font-size:13px;font-weight:700}
+.qty-ctrl{display:flex;align-items:center;border:1.5px solid var(--gray-200);border-radius:6px;overflow:hidden}
+.qty-ctrl button{width:38px;height:38px;background:#fff;border:none;cursor:pointer;font-size:18px;color:var(--black);display:flex;align-items:center;justify-content:center;transition:background 0.1s}
+.qty-ctrl button:hover{background:var(--gray-100)}
+.qty-val{width:42px;text-align:center;font-size:15px;font-weight:700;border-right:1px solid var(--gray-200);border-left:1px solid var(--gray-200);height:38px;display:flex;align-items:center;justify-content:center}
+
+/* BUTTONS */
+.btn-primary{width:100%;padding:15px;background:var(--black);color:#fff;border:none;border-radius:6px;font-family:'Tajawal',sans-serif;font-size:15px;font-weight:700;cursor:pointer;margin-bottom:10px;transition:background 0.15s;letter-spacing:0.3px}
+.btn-primary:hover{background:#222}
+.btn-secondary{width:100%;padding:15px;background:#5a31f4;color:#fff;border:none;border-radius:6px;font-family:'Tajawal',sans-serif;font-size:15px;font-weight:700;cursor:pointer;margin-bottom:16px;transition:background 0.15s}
+.btn-secondary:hover{background:#4a24e0}
+
+/* TRUST */
+.trust-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:18px}
+.trust-item{display:flex;flex-direction:column;align-items:center;gap:4px;background:var(--gray-50);border:1px solid var(--gray-200);border-radius:var(--radius);padding:10px 6px;text-align:center}
+.trust-icon{font-size:18px}
+.trust-text{font-size:11px;color:var(--gray-600);font-weight:500;line-height:1.3}
+
+/* ACCORDION */
+.accordion{border-top:1px solid var(--gray-200)}
+.acc-item{border-bottom:1px solid var(--gray-200)}
+.acc-btn{width:100%;display:flex;justify-content:space-between;align-items:center;padding:14px 0;background:none;border:none;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:14px;font-weight:700;color:var(--black);text-align:right}
+.acc-icon{font-size:18px;color:var(--gray-400);transition:transform 0.2s;flex-shrink:0}
+.acc-content{font-size:13px;color:var(--gray-600);line-height:1.8;padding-bottom:14px;display:none}
+.acc-content.open{display:block}
+.acc-icon.open{transform:rotate(45deg)}
+
+/* PAIN SECTION */
+.section{padding:48px 32px;max-width:1200px;margin:0 auto}
+.section-title{font-size:22px;font-weight:800;margin-bottom:8px;letter-spacing:-0.3px}
+.section-sub{font-size:14px;color:var(--gray-600);margin-bottom:32px}
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pain-card{background:#fff5f5;border:1px solid #fecaca;border-radius:var(--radius-lg);padding:20px}
+.pain-icon{font-size:28px;margin-bottom:10px}
+.pain-title{font-size:15px;font-weight:700;margin-bottom:6px;color:#b91c1c}
+.pain-desc{font-size:13px;color:var(--gray-600);line-height:1.7}
+
+/* FEATURES */
+.features-section{background:var(--gray-50);padding:48px 0}
+.features-inner{max-width:1200px;margin:0 auto;padding:0 32px}
+.features-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;margin-top:32px}
+.feature-item{display:flex;gap:16px;align-items:flex-start}
+.feature-icon-wrap{width:48px;height:48px;border-radius:var(--radius);background:#fff;border:1px solid var(--gray-200);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.feature-title{font-size:15px;font-weight:700;margin-bottom:4px}
+.feature-desc{font-size:13px;color:var(--gray-600);line-height:1.7}
+
+/* GALLERY SECTION */
+.gallery-section{padding:48px 32px;max-width:1200px;margin:0 auto}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.gcard{background:var(--gray-50);border:1px solid var(--gray-200);border-radius:var(--radius-lg);overflow:hidden}
+.gcard-img{aspect-ratio:1;overflow:hidden;background:#eee}
+.gcard-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.3s}
+.gcard:hover .gcard-img img{transform:scale(1.05)}
+.gcard-body{padding:14px}
+.gcard-badge{display:inline-block;background:var(--black);color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:3px;margin-bottom:6px;letter-spacing:0.5px}
+.gcard-title{font-size:13px;font-weight:700;margin-bottom:4px}
+.gcard-desc{font-size:12px;color:var(--gray-600);line-height:1.6}
+
+/* REVIEWS */
+.reviews-section{padding:48px 32px;max-width:1200px;margin:0 auto}
+.reviews-header{display:flex;align-items:center;gap:24px;margin-bottom:32px;padding:24px;background:var(--gray-50);border:1px solid var(--gray-200);border-radius:var(--radius-lg)}
+.review-score{text-align:center}
+.score-num{font-size:48px;font-weight:800;line-height:1}
+.score-stars{color:var(--yellow);font-size:20px;margin:4px 0}
+.score-total{font-size:13px;color:var(--gray-600)}
+.reviews-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.review-card{border:1px solid var(--gray-200);border-radius:var(--radius-lg);padding:18px}
+.rev-header{display:flex;justify-content:space-between;align-items:start;margin-bottom:10px}
+.rev-name{font-size:14px;font-weight:700}
+.rev-stars{color:var(--yellow);font-size:13px}
+.rev-text{font-size:13px;color:var(--gray-600);line-height:1.7}
+.rev-verified{font-size:11px;color:var(--green);margin-top:8px;font-weight:500}
+
+/* ORDER FORM */
+.order-section{background:var(--black);padding:60px 32px;color:#fff}
+.order-inner{max-width:700px;margin:0 auto}
+.order-title{font-size:26px;font-weight:800;margin-bottom:6px;text-align:center}
+.order-sub{font-size:14px;color:#aaa;margin-bottom:32px;text-align:center}
+.form-group{margin-bottom:16px}
+.form-label{font-size:13px;font-weight:700;color:#ddd;display:block;margin-bottom:6px}
+.form-input{width:100%;padding:12px 14px;background:#1a1a1a;border:1.5px solid #333;border-radius:6px;color:#fff;font-family:'Tajawal',sans-serif;font-size:14px;outline:none;transition:border-color 0.15s}
+.form-input:focus{border-color:#555}
+.form-select{width:100%;padding:12px 14px;background:#1a1a1a;border:1.5px solid #333;border-radius:6px;color:#fff;font-family:'Tajawal',sans-serif;font-size:14px;outline:none;cursor:pointer;appearance:none;-webkit-appearance:none}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.delivery-info{background:#111;border:1px solid #333;border-radius:var(--radius-lg);padding:16px;margin-bottom:16px;display:none}
+.delivery-info.show{display:block}
+.delivery-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #222;font-size:13px}
+.delivery-row:last-child{border-bottom:none}
+.delivery-key{color:#aaa}
+.delivery-val{font-weight:700;color:#fff}
+.order-summary{background:#111;border:1px solid #2a2a2a;border-radius:var(--radius-lg);padding:20px;margin-bottom:20px}
+.summary-row{display:flex;justify-content:space-between;font-size:14px;padding:6px 0}
+.summary-total{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding-top:12px;border-top:1px solid #333;margin-top:6px}
+.total-price{color:#f59e0b}
+.btn-order{width:100%;padding:18px;background:#f59e0b;color:var(--black);border:none;border-radius:6px;font-family:'Tajawal',sans-serif;font-size:17px;font-weight:800;cursor:pointer;transition:background 0.15s;letter-spacing:0.3px}
+.btn-order:hover{background:#e08e00}
+.order-success{background:#16a34a;color:#fff;border-radius:var(--radius-lg);padding:24px;text-align:center;display:none;margin-top:16px}
+.order-success h3{font-size:18px;margin-bottom:6px}
+.order-success p{font-size:13px;opacity:0.9}
+
+/* WILAYAS TABLE */
+.wilayas-section{padding:48px 32px;max-width:1200px;margin:0 auto}
+.wilayas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.wilaya-card{background:var(--gray-50);border:1px solid var(--gray-200);border-radius:var(--radius);padding:12px 14px}
+.wilaya-name{font-size:13px;font-weight:700;margin-bottom:6px;color:var(--black)}
+.wilaya-meta{display:flex;gap:8px;flex-wrap:wrap}
+.wmeta{font-size:11px;color:var(--gray-600);background:#fff;border:1px solid var(--gray-200);border-radius:4px;padding:2px 7px}
+.wmeta.na{color:#aaa;background:var(--gray-100)}
+
+/* FOOTER */
+footer{background:var(--gray-50);border-top:1px solid var(--gray-200);padding:32px;text-align:center}
+.footer-badges{display:flex;justify-content:center;gap:24px;margin-bottom:16px;flex-wrap:wrap}
+.fbadge{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--gray-600)}
+.footer-copy{font-size:12px;color:var(--gray-400)}
+
+/* STICKY CTA (mobile) */
+.sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--gray-200);padding:12px 16px;z-index:200;box-shadow:0 -4px 16px rgba(0,0,0,0.08)}
+.sticky-inner{display:flex;align-items:center;gap:10px}
+.sticky-price{font-size:18px;font-weight:800}
+.sticky-btn{flex:1;padding:13px;background:var(--black);color:#fff;border:none;border-radius:6px;font-family:'Tajawal',sans-serif;font-size:14px;font-weight:700;cursor:pointer}
+
+/* WA BUTTON */
+.wa-btn{position:fixed;left:20px;bottom:24px;width:52px;height:52px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,0.2);z-index:300;text-decoration:none;transition:transform 0.2s}
+.wa-btn:hover{transform:scale(1.08)}
+.wa-btn svg{width:28px;height:28px;fill:#fff}
+
+@media(max-width:900px){
+  .product-wrap{grid-template-columns:1fr;padding:16px}
+  .gallery{padding-left:0;padding-bottom:24px}
+  .pain-grid,.features-grid,.reviews-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .wilayas-grid{grid-template-columns:repeat(2,1fr)}
+  .form-grid{grid-template-columns:1fr}
+  .trust-grid{grid-template-columns:1fr 1fr}
+  header{padding:0 16px}
+  .section,.gallery-section,.reviews-section,.wilayas-section{padding:32px 16px}
+  .sticky-cta{display:block}
+  body{padding-bottom:70px}
+}
+@media(max-width:500px){
+  .product-title{font-size:20px}
+  .wilayas-grid{grid-template-columns:1fr}
+  .header-badges{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="ann-bar">🚚 توصيل لجميع الولايات · الدفع عند الاستلام · <span>✅ أصلي 100%</span></div>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">ZOLO<span>DZ</span></div>
+  <div class="header-badges">
+    <div class="hbadge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      أصلي 100%
+    </div>
+    <div class="hbadge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      توصيل لجميع الولايات
+    </div>
+    <div class="hbadge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+      دفع عند الاستلام
+    </div>
+  </div>
+</header>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="#">الرئيسية</a><span>/</span>
+  <a href="#">شواحن</a><span>/</span>
+  Anker Zolo 20W Original
+</div>
+
+<!-- PRODUCT SECTION -->
+<div class="product-wrap">
+  <!-- GALLERY -->
+  <div class="gallery">
+    <div class="main-img" id="mainImg">
+      <img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-1.jpg" alt="شاحن Anker Zolo 20W" id="mainImgEl" onerror="this.style.display='none'">
+      <div style="width:100%;height:100%;background:linear-gradient(135deg,#f0ece4,#e2dcd0);display:flex;align-items:center;justify-content:center;position:absolute;inset:0;z-index:-1">
+        <svg width="100" height="100" viewBox="0 0 100 100" fill="none" style="opacity:0.2">
+          <rect x="30" y="10" width="40" height="55" rx="8" stroke="#333" stroke-width="3"/>
+          <path d="M42 65 L42 85 M58 65 L58 85" stroke="#333" stroke-width="3"/>
+          <rect x="38" y="85" width="24" height="8" rx="4" stroke="#333" stroke-width="2.5"/>
+          <circle cx="50" cy="35" r="8" stroke="#333" stroke-width="2.5"/>
+          <path d="M46 35 L50 31 L54 35" stroke="#333" stroke-width="2.5" fill="none"/>
+        </svg>
+      </div>
+      <div class="img-badge">🔋 20W</div>
+    </div>
+    <div class="thumbs">
+      <div class="thumb active" onclick="setThumb(this,'https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-1.jpg')">
+        <img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-1.jpg" onerror="this.style.display='none'">
+      </div>
+      <div class="thumb" onclick="setThumb(this,'https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-3.jpg')">
+        <img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-3.jpg" onerror="this.style.display='none'">
+      </div>
+      <div class="thumb" onclick="setThumb(this,'https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-5.jpg')">
+        <img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-5.jpg" onerror="this.style.display='none'">
+      </div>
+      <div class="thumb" onclick="setThumb(this,'https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-6.jpg')">
+        <img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-6.jpg" onerror="this.style.display='none'">
+      </div>
+      <div class="thumb" onclick="setThumb(this,'https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-cnc.jpg')">
+        <img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-cnc.jpg" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT INFO -->
+  <div class="product-info">
+    <div class="brand-tag">Anker Zolo — أصلي 100%</div>
+    <h1 class="product-title">شاحن Anker Zolo 20W<br>— شحن سريع بارد وآمن ⚡</h1>
+    <p class="product-sub">اشحن هاتفك بسرعة الصاروخ دون أن تدمّر بطاريته بالحرارة الزائدة. تقنية GaN + ActiveShield 2.0.</p>
+    
+    <div class="rating-row">
+      <span class="stars">★★★★★</span>
+      <span class="reviews-count">تقييمات العملاء (128)</span>
+    </div>
+
+    <div class="price-block">
+      <div class="price-label">سعر المنتج</div>
+      <div class="price-row">
+        <div class="price-main">2500 دج</div>
+        <div class="price-unit">+ تكلفة التوصيل حسب الولاية</div>
+      </div>
+      <div class="price-note">💳 الدفع عند الاستلام — لا دفع مسبق</div>
+    </div>
+
+    <div class="qty-row">
+      <span class="qty-label">الكمية</span>
+      <div class="qty-ctrl">
+        <button onclick="changeQty(-1)">−</button>
+        <span class="qty-val" id="qty">1</span>
+        <button onclick="changeQty(1)">+</button>
+      </div>
+    </div>
+
+    <button class="btn-primary" onclick="scrollToOrder()">🛒 اطلب الآن — 2500 دج</button>
+    <button class="btn-secondary" onclick="scrollToOrder()">⚡ اطلب بالدفع عند الاستلام</button>
+
+    <div class="trust-grid">
+      <div class="trust-item">
+        <span class="trust-icon">✅</span>
+        <span class="trust-text">أصلي 100% مضمون</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">🚚</span>
+        <span class="trust-text">توصيل لكل الولايات</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">💳</span>
+        <span class="trust-text">دفع عند الاستلام</span>
+      </div>
+    </div>
+
+    <div class="accordion">
+      <div class="acc-item">
+        <button class="acc-btn" onclick="toggleAcc(this)">
+          <span>المواصفات التقنية</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="acc-content">
+          قدرة الشحن: 20 واط · منفذ USB-C · تقنية GaN للشحن الأسرع والأبرد · نظام حماية ActiveShield 2.0 لمراقبة الحرارة والشحن الزائد · حجم مدمج وخفيف الوزن · متوافق مع جميع الهواتف التي تدعم USB-C.
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" onclick="toggleAcc(this)">
+          <span>الشحن والتوصيل</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="acc-content">
+          التوصيل متوفر لجميع الولايات. يُحسب سعر التوصيل حسب ولايتك وطريقة الاستلام (منزل أو مكتب). سيتصل بك فريقنا لتأكيد الطلب وإعطائك عنوان مكتب التسليم.
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" onclick="toggleAcc(this)">
+          <span>طريقة الدفع</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="acc-content">
+          الدفع عند الاستلام فقط — لا نطلب منك أي مبلغ مسبقاً. تدفع فقط عند استلامك للمنتج بيدك مباشرة من المندوب أو مكتب التوصيل.
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn" onclick="toggleAcc(this)">
+          <span>ضمان الجودة والأصالة</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="acc-content">
+          جميع منتجاتنا أصلية 100% من Anker. في حال وصل المنتج تالفاً أو مختلفاً عما طلبت، سيتم استبداله فوراً. نضمن رضاك أو نعيد لك حقك.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAIN SECTION -->
+<div class="section" style="border-top:1px solid #f0f0f0">
+  <h2 class="section-title">هل تعاني من هذه المشاكل؟ 😩</h2>
+  <p class="section-sub">معظم مستخدمي الهواتف في الجزائر يواجهون هذه المشاكل يومياً...</p>
+  <div class="pain-grid">
+    <div class="pain-card">
+      <div class="pain-icon">❌</div>
+      <div class="pain-title">شحن بطيء يضيع وقتك</div>
+      <div class="pain-desc">تنتظر طويلاً حتى يصل هاتفك إلى نسبة مناسبة، خصوصاً في أوقات الخروج أو العمل.</div>
+    </div>
+    <div class="pain-card">
+      <div class="pain-icon">🔥</div>
+      <div class="pain-title">الهاتف يسخن بشكل مزعج</div>
+      <div class="pain-desc">السخونة الزائدة تضعف البطارية مع الوقت وتجعلك غير مرتاح أثناء الاستعمال أو اللعب.</div>
+    </div>
+    <div class="pain-card">
+      <div class="pain-icon">⚠️</div>
+      <div class="pain-title">شواحن مقلدة وغير مضمونة</div>
+      <div class="pain-desc">المنتجات الرديئة قد تسبب تلف المنفذ أو الشحن المتقطع أو ارتفاعاً خطيراً في الحرارة.</div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES SECTION -->
+<div class="features-section">
+  <div class="features-inner">
+    <h2 class="section-title">فوائد تحسّها من أول استعمال ✨</h2>
+    <p class="section-sub">هذا الشاحن يجمع بين السرعة، الأمان، والحجم الصغير.</p>
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon-wrap">❄️</div>
+        <div>
+          <div class="feature-title">شحن بارد يحمي البطارية</div>
+          <div class="feature-desc">يقلل من السخونة المزعجة ويساعد على الحفاظ على صحة البطارية على المدى الطويل.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon-wrap">⚡</div>
+        <div>
+          <div class="feature-title">سرعة 20 واط مستقرة</div>
+          <div class="feature-desc">قدرة مناسبة لمن يريد شحناً سريعاً وثابتاً بدون انتظار طويل في المواقف اليومية.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon-wrap">🛡️</div>
+        <div>
+          <div class="feature-title">حماية ActiveShield 2.0</div>
+          <div class="feature-desc">مراقبة مستمرة للحرارة والطاقة لتقليل مخاطر الشحن الزائد أو السخونة العالية.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon-wrap">🎒</div>
+        <div>
+          <div class="feature-title">تصميم مدمج وخفيف</div>
+          <div class="feature-desc">حجمه الصغير يجعله مثالياً للتنقل اليومي أو السفر أو إبقائه دائماً داخل حقيبتك.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon-wrap">📱</div>
+        <div>
+          <div class="feature-title">متوافق مع مختلف الأجهزة</div>
+          <div class="feature-desc">مناسب للهواتف والأجهزة الحديثة التي تدعم الشحن عبر USB-C أو بروتوكولات الشحن السريع.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon-wrap">⚙️</div>
+        <div>
+          <div class="feature-title">تقنية GaN المتطورة</div>
+          <div class="feature-desc">تساعد على رفع الكفاءة وتحسين الأداء في الشحن السريع مع حرارة أقل من الشواحن التقليدية.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT GALLERY -->
+<div class="gallery-section">
+  <h2 class="section-title">شاهد المنتج عن قرب 📸</h2>
+  <p class="section-sub">تصميم أنيق يعكس الجودة الأصلية من Anker</p>
+  <div class="gallery-grid">
+    <div class="gcard">
+      <div class="gcard-img"><img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-cnc.jpg" alt="" loading="lazy"></div>
+      <div class="gcard-body">
+        <span class="gcard-badge">أصلي 100%</span>
+        <div class="gcard-title">واجهة أنيقة ومنفذ USB-C</div>
+        <div class="gcard-desc">تصميم نظيف من Anker مع منفذ سريع يليق بمنتج أصلي.</div>
+      </div>
+    </div>
+    <div class="gcard">
+      <div class="gcard-img"><img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-3.jpg" alt="" loading="lazy"></div>
+      <div class="gcard-body">
+        <span class="gcard-badge">GaN</span>
+        <div class="gcard-title">سرعة مستقرة بدون سخونة</div>
+        <div class="gcard-desc">تقنية GaN ترفع الكفاءة وتحسن الأداء مع حرارة أقل.</div>
+      </div>
+    </div>
+    <div class="gcard">
+      <div class="gcard-img"><img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-5.jpg" alt="" loading="lazy"></div>
+      <div class="gcard-body">
+        <span class="gcard-badge">Compact</span>
+        <div class="gcard-title">حجم صغير سهل الحمل</div>
+        <div class="gcard-desc">في الجيب أو الحقيبة، مثالي للتنقل اليومي.</div>
+      </div>
+    </div>
+    <div class="gcard">
+      <div class="gcard-img"><img src="https://stalwart-kitsune-f779be.netlify.app/Anker Zolo 20W Original _ شاحن سريع وآمنيب_files/anker-zelo-6.jpg" alt="" loading="lazy"></div>
+      <div class="gcard-body">
+        <span class="gcard-badge">ActiveShield 2.0</span>
+        <div class="gcard-title">حماية في الوقت الحقيقي</div>
+        <div class="gcard-desc">مراقبة مستمرة للحرارة والطاقة لأمان تام.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- REVIEWS -->
+<div class="reviews-section" id="reviews">
+  <h2 class="section-title">آراء زبائن جرّبوه فعلاً ⭐</h2>
+  <div class="reviews-header">
+    <div class="review-score">
+      <div class="score-num">5.0</div>
+      <div class="score-stars">★★★★★</div>
+      <div class="score-total">128 تقييم</div>
+    </div>
+    <div style="flex:1">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <div style="display:flex;align-items:center;gap:8px">
+          <span style="font-size:12px;color:#666;width:20px">5★</span>
+          <div style="flex:1;height:6px;background:#eee;border-radius:3px;overflow:hidden"><div style="width:92%;height:100%;background:#f59e0b;border-radius:3px"></div></div>
+          <span style="font-size:12px;color:#666">92%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <span style="font-size:12px;color:#666;width:20px">4★</span>
+          <div style="flex:1;height:6px;background:#eee;border-radius:3px;overflow:hidden"><div style="width:6%;height:100%;background:#f59e0b;border-radius:3px"></div></div>
+          <span style="font-size:12px;color:#666">6%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <span style="font-size:12px;color:#666;width:20px">3★</span>
+          <div style="flex:1;height:6px;background:#eee;border-radius:3px;overflow:hidden"><div style="width:2%;height:100%;background:#f59e0b;border-radius:3px"></div></div>
+          <span style="font-size:12px;color:#666">2%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="rev-header">
+        <div class="rev-name">أمين.ر — وهران</div>
+        <div class="rev-stars">★★★★★</div>
+      </div>
+      <div class="rev-text">وصلني أصلي ونظيف، الشحن أسرع من الشاحن القديم والهاتف لم يعد يسخن مثل قبل. أنصح به بشدة لكل من يريد شاحناً موثوقاً.</div>
+      <div class="rev-verified">✅ مشتري موثق</div>
+    </div>
+    <div class="review-card">
+      <div class="rev-header">
+        <div class="rev-name">سارة.م — الجزائر</div>
+        <div class="rev-stars">★★★★★</div>
+      </div>
+      <div class="rev-text">أعجبني حجمه الصغير وسرعته. مناسب جداً في الحقيبة، ومع الدفع عند الاستلام كان القرار سهلاً. التوصيل وصل في يومين.</div>
+      <div class="rev-verified">✅ مشتري موثق</div>
+    </div>
+    <div class="review-card">
+      <div class="rev-header">
+        <div class="rev-name">كريم.ب — قسنطينة</div>
+        <div class="rev-stars">★★★★★</div>
+      </div>
+      <div class="rev-text">كنت خايف يكون نسخة مقلدة بصح وصل أصلي ومع الكرتون والملصق. الشحن فعلاً سريع ومريح. شكراً!</div>
+      <div class="rev-verified">✅ مشتري موثق</div>
+    </div>
+    <div class="review-card">
+      <div class="rev-header">
+        <div class="rev-name">ياسمين.ح — عنابة</div>
+        <div class="rev-stars">★★★★★</div>
+      </div>
+      <div class="rev-text">ممتاز للسفر والتنقل. خريتو لبنتي وهي راضية عليه بزاف. الهاتف تبعها كان يسخن مع الشاحن القديم والحين ماعادش.</div>
+      <div class="rev-verified">✅ مشتري موثق</div>
+    </div>
+  </div>
+</div>
+
+<!-- ORDER FORM -->
+<div class="order-section" id="order-form">
+  <div class="order-inner">
+    <h2 class="order-title">اطلبه الآن وخليه يوصلك لبابك 📦</h2>
+    <p class="order-sub">أكمل البيانات وسنتصل بك لتأكيد الطلب · الدفع عند الاستلام فقط</p>
+    
+    <div class="form-group">
+      <label class="form-label">الاسم الكامل</label>
+      <input type="text" class="form-input" id="fname" placeholder="أدخل اسمك الكامل">
+    </div>
+    <div class="form-group">
+      <label class="form-label">رقم الهاتف</label>
+      <input type="tel" class="form-input" id="fphone" placeholder="06XXXXXXXX أو 07XXXXXXXX">
+    </div>
+    <div class="form-grid">
+      <div class="form-group">
+        <label class="form-label">الولاية</label>
+        <select class="form-select form-input" id="fwilaya" onchange="updateDelivery()">
+          <option value="">-- اختر ولايتك --</option>
+          <option value="01|أدرار|3-7 أيام|1000|600">01 - أدرار</option>
+          <option value="02|الشلف|1-2 أيام|600|350">02 - الشلف</option>
+          <option value="03|الأغواط|1-3 أيام|750|500">03 - الأغواط</option>
+          <option value="04|أم البواقي|1-3 أيام|700|400">04 - أم البواقي</option>
+          <option value="05|باتنة|1-3 أيام|650|350">05 - باتنة</option>
+          <option value="06|بجاية|1-3 أيام|550|300">06 - بجاية</option>
+          <option value="07|بسكرة|2-4 أيام|800|500">07 - بسكرة</option>
+          <option value="08|بشار|3-5 أيام|1050|700">08 - بشار</option>
+          <option value="09|البليدة|24 ساعة|250|0">09 - البليدة</option>
+          <option value="10|البويرة|1-2 أيام|600|400">10 - البويرة</option>
+          <option value="11|تمنراست|1-3 أيام|1200|600">11 - تمنراست</option>
+          <option value="12|تبسة|1-3 أيام|700|450">12 - تبسة</option>
+          <option value="13|تلمسان|1-3 أيام|700|400">13 - تلمسان</option>
+          <option value="14|تيارت|1-3 أيام|700|400">14 - تيارت</option>
+          <option value="15|تيزي وزو|1-2 أيام|550|350">15 - تيزي وزو</option>
+          <option value="16|الجزائر|24 ساعة|250|100">16 - الجزائر</option>
+          <option value="17|الجلفة|1-2 أيام|750|500">17 - الجلفة</option>
+          <option value="18|جيجل|1-3 أيام|600|400">18 - جيجل</option>
+          <option value="19|سطيف|1-3 أيام|550|350">19 - سطيف</option>
+          <option value="20|سعيدة|1-3 أيام|750|450">20 - سعيدة</option>
+          <option value="21|سكيكدة|1-3 أيام|650|400">21 - سكيكدة</option>
+          <option value="22|سيدي بلعباس|1-3 أيام|650|400">22 - سيدي بلعباس</option>
+          <option value="23|عنابة|1-3 أيام|550|350">23 - عنابة</option>
+          <option value="24|قالمة|1-3 أيام|700|400">24 - قالمة</option>
+          <option value="25|قسنطينة|1-3 أيام|550|350">25 - قسنطينة</option>
+          <option value="26|المدية|1-2 أيام|600|400">26 - المدية</option>
+          <option value="27|مستغانم|1-3 أيام|600|400">27 - مستغانم</option>
+          <option value="28|المسيلة|2-4 أيام|650|400">28 - المسيلة</option>
+          <option value="29|معسكر|1-3 أيام|650|400">29 - معسكر</option>
+          <option value="30|ورقلة|2-4 أيام|800|500">30 - ورقلة</option>
+          <option value="31|وهران|1-3 أيام|550|300">31 - وهران</option>
+          <option value="32|البيض|2-4 أيام|850|550">32 - البيض</option>
+          <option value="33|إليزي|3-7 أيام|1300|900">33 - إليزي</option>
+          <option value="34|برج بوعريريج|1-3 أيام|600|400">34 - برج بوعريريج</option>
+          <option value="35|بومرداس|1-2 أيام|500|350">35 - بومرداس</option>
+          <option value="36|الطارف|1-3 أيام|700|400">36 - الطارف</option>
+          <option value="37|تندوف|3-7 أيام|1300|900">37 - تندوف</option>
+          <option value="38|تيسمسيلت|1-3 أيام|700|400">38 - تيسمسيلت</option>
+          <option value="39|الوادي|2-4 أيام|800|500">39 - الوادي</option>
+          <option value="40|خنشلة|1-3 أيام|700|450">40 - خنشلة</option>
+          <option value="41|سوق أهراس|1-3 أيام|800|450">41 - سوق أهراس</option>
+          <option value="42|تيبازة|1-2 أيام|500|350">42 - تيبازة</option>
+          <option value="43|ميلة|1-3 أيام|650|400">43 - ميلة</option>
+          <option value="44|عين الدفلى|1-2 أيام|600|400">44 - عين الدفلى</option>
+          <option value="45|النعامة|3-5 أيام|900|600">45 - النعامة</option>
+          <option value="46|عين تموشنت|1-3 أيام|600|450">46 - عين تموشنت</option>
+          <option value="47|غرداية|2-4 أيام|850|500">47 - غرداية</option>
+          <option value="48|غليزان|1-3 أيام|600|450">48 - غليزان</option>
+          <option value="49|تيميمون|3-7 أيام|1200|700">49 - تيميمون</option>
+          <option value="50|برج باجي مختار|غير متوفر|0|0|na">50 - برج باجي مختار (غير متوفر)</option>
+          <option value="51|أولاد جلال|3-7 أيام|800|500">51 - أولاد جلال</option>
+          <option value="52|بني عباس|3-7 أيام|1100|1100">52 - بني عباس</option>
+          <option value="53|عين صالح|3-7 أيام|1200|700">53 - عين صالح</option>
+          <option value="54|عين قزام|غير متوفر|0|0|na">54 - عين قزام (غير متوفر)</option>
+          <option value="55|تقرت|2-4 أيام|850|500">55 - تقرت</option>
+          <option value="56|جانت|غير متوفر|0|0|na">56 - جانت (غير متوفر)</option>
+          <option value="57|المغير|2-4 أيام|900|900">57 - المغير</option>
+          <option value="58|المنيعة|3-7 أيام|900|600">58 - المنيعة</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">الكمية</label>
+        <select class="form-select form-input" id="fqty" onchange="updateDelivery()">
+          <option value="1">1 قطعة</option>
+          <option value="2">2 قطعة</option>
+          <option value="3">3 قطع</option>
+          <option value="4">4 قطع</option>
+          <option value="5">5 قطع</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">طريقة الاستلام</label>
+      <select class="form-select form-input" id="fdelivery" onchange="updateDelivery()">
+        <option value="home">🏠 توصيل إلى المنزل</option>
+        <option value="office">🏢 مكتب التوصيل (أرخص)</option>
+      </select>
+    </div>
+
+    <div class="delivery-info" id="deliveryInfo">
+      <div class="delivery-row"><span class="delivery-key">الولاية</span><span class="delivery-val" id="dWilaya">—</span></div>
+      <div class="delivery-row"><span class="delivery-key">مدة الوصول</span><span class="delivery-val" id="dTime">—</span></div>
+      <div class="delivery-row"><span class="delivery-key">تكلفة التوصيل</span><span class="delivery-val" id="dShip">—</span></div>
+    </div>
+
+    <div class="order-summary" id="orderSummary">
+      <div class="summary-row"><span>سعر المنتج</span><span id="sProduct">2500 دج</span></div>
+      <div class="summary-row"><span>التوصيل</span><span id="sShip">اختر ولايتك</span></div>
+      <div class="summary-total"><span>المجموع النهائي</span><span class="total-price" id="sTotal">—</span></div>
+    </div>
+
+    <button class="btn-order" onclick="submitOrder()">✅ أكد طلبك الآن</button>
+    
+    <div class="order-success" id="successMsg">
+      <h3>✅ تم استلام طلبك بنجاح!</h3>
+      <p>سنتصل بك قريباً لتأكيد الطلب وإعطائك تفاصيل التوصيل. شكراً لثقتك بنا!</p>
+    </div>
+
+    <p style="text-align:center;font-size:12px;color:#666;margin-top:16px">🔒 بياناتك محفوظة وآمنة · لا دفع مسبق · الدفع عند الاستلام فقط</p>
+  </div>
+</div>
+
+<!-- WILAYAS TABLE -->
+<div class="wilayas-section">
+  <h2 class="section-title">أسعار التوصيل لكل ولاية 🗺️</h2>
+  <p class="section-sub" style="margin-bottom:24px">سعر التوصيل إلى المنزل / المكتب ومدة الوصول</p>
+  <div class="wilayas-grid" id="wilayasGrid"></div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-badges">
+    <div class="fbadge">✅ أصلي 100% مضمون</div>
+    <div class="fbadge">🚚 توصيل لكل الولايات</div>
+    <div class="fbadge">💳 دفع عند الاستلام</div>
+    <div class="fbadge">🔒 بياناتك آمنة</div>
+  </div>
+  <p class="footer-copy">© 2025 Anker Zolo DZ · جميع الحقوق محفوظة</p>
+</footer>
+
+<!-- STICKY CTA -->
+<div class="sticky-cta">
+  <div class="sticky-inner">
+    <div class="sticky-price">2500 دج</div>
+    <button class="sticky-btn" onclick="scrollToOrder()">🛒 اطلب الآن — الدفع عند الاستلام</button>
+  </div>
+</div>
+
+<!-- WA BUTTON -->
+<a href="https://wa.me/213773342181" class="wa-btn" target="_blank" title="تواصل معنا واتساب">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// Wilaya data
+const wilayas = [
+  {n:"01 - أدرار",t:"3-7 أيام",h:1000,o:600},
+  {n:"02 - الشلف",t:"1-2 أيام",h:600,o:350},
+  {n:"03 - الأغواط",t:"1-3 أيام",h:750,o:500},
+  {n:"04 - أم البواقي",t:"1-3 أيام",h:700,o:400},
+  {n:"05 - باتنة",t:"1-3 أيام",h:650,o:350},
+  {n:"06 - بجاية",t:"1-3 أيام",h:550,o:300},
+  {n:"07 - بسكرة",t:"2-4 أيام",h:800,o:500},
+  {n:"08 - بشار",t:"3-5 أيام",h:1050,o:700},
+  {n:"09 - البليدة",t:"24 ساعة",h:250,o:0},
+  {n:"10 - البويرة",t:"1-2 أيام",h:600,o:400},
+  {n:"11 - تمنراست",t:"1-3 أيام",h:1200,o:600},
+  {n:"12 - تبسة",t:"1-3 أيام",h:700,o:450},
+  {n:"13 - تلمسان",t:"1-3 أيام",h:700,o:400},
+  {n:"14 - تيارت",t:"1-3 أيام",h:700,o:400},
+  {n:"15 - تيزي وزو",t:"1-2 أيام",h:550,o:350},
+  {n:"16 - الجزائر",t:"24 ساعة",h:250,o:100},
+  {n:"17 - الجلفة",t:"1-2 أيام",h:750,o:500},
+  {n:"18 - جيجل",t:"1-3 أيام",h:600,o:400},
+  {n:"19 - سطيف",t:"1-3 أيام",h:550,o:350},
+  {n:"20 - سعيدة",t:"1-3 أيام",h:750,o:450},
+  {n:"21 - سكيكدة",t:"1-3 أيام",h:650,o:400},
+  {n:"22 - سيدي بلعباس",t:"1-3 أيام",h:650,o:400},
+  {n:"23 - عنابة",t:"1-3 أيام",h:550,o:350},
+  {n:"24 - قالمة",t:"1-3 أيام",h:700,o:400},
+  {n:"25 - قسنطينة",t:"1-3 أيام",h:550,o:350},
+  {n:"26 - المدية",t:"1-2 أيام",h:600,o:400},
+  {n:"27 - مستغانم",t:"1-3 أيام",h:600,o:400},
+  {n:"28 - المسيلة",t:"2-4 أيام",h:650,o:400},
+  {n:"29 - معسكر",t:"1-3 أيام",h:650,o:400},
+  {n:"30 - ورقلة",t:"2-4 أيام",h:800,o:500},
+  {n:"31 - وهران",t:"1-3 أيام",h:550,o:300},
+  {n:"32 - البيض",t:"2-4 أيام",h:850,o:550},
+  {n:"33 - إليزي",t:"3-7 أيام",h:1300,o:900},
+  {n:"34 - برج بوعريريج",t:"1-3 أيام",h:600,o:400},
+  {n:"35 - بومرداس",t:"1-2 أيام",h:500,o:350},
+  {n:"36 - الطارف",t:"1-3 أيام",h:700,o:400},
+  {n:"37 - تندوف",t:"3-7 أيام",h:1300,o:900},
+  {n:"38 - تيسمسيلت",t:"1-3 أيام",h:700,o:400},
+  {n:"39 - الوادي",t:"2-4 أيام",h:800,o:500},
+  {n:"40 - خنشلة",t:"1-3 أيام",h:700,o:450},
+  {n:"41 - سوق أهراس",t:"1-3 أيام",h:800,o:450},
+  {n:"42 - تيبازة",t:"1-2 أيام",h:500,o:350},
+  {n:"43 - ميلة",t:"1-3 أيام",h:650,o:400},
+  {n:"44 - عين الدفلى",t:"1-2 أيام",h:600,o:400},
+  {n:"45 - النعامة",t:"3-5 أيام",h:900,o:600},
+  {n:"46 - عين تموشنت",t:"1-3 أيام",h:600,o:450},
+  {n:"47 - غرداية",t:"2-4 أيام",h:850,o:500},
+  {n:"48 - غليزان",t:"1-3 أيام",h:600,o:450},
+  {n:"49 - تيميمون",t:"3-7 أيام",h:1200,o:700},
+  {n:"50 - برج باجي مختار",t:"غير متوفر",h:0,o:0,na:true},
+  {n:"51 - أولاد جلال",t:"3-7 أيام",h:800,o:500},
+  {n:"52 - بني عباس",t:"3-7 أيام",h:1100,o:1100},
+  {n:"53 - عين صالح",t:"3-7 أيام",h:1200,o:700},
+  {n:"54 - عين قزام",t:"غير متوفر",h:0,o:0,na:true},
+  {n:"55 - تقرت",t:"2-4 أيام",h:850,o:500},
+  {n:"56 - جانت",t:"غير متوفر",h:0,o:0,na:true},
+  {n:"57 - المغير",t:"2-4 أيام",h:900,o:900},
+  {n:"58 - المنيعة",t:"3-7 أيام",h:900,o:600}
+];
+
+// Render wilaya cards
+const grid = document.getElementById('wilayasGrid');
+wilayas.forEach(w=>{
+  const c=document.createElement('div');
+  c.className='wilaya-card';
+  c.innerHTML=`<div class="wilaya-name">${w.n}</div><div class="wilaya-meta">
+    <span class="wmeta${w.na?' na':''}">${w.t}</span>
+    ${w.na?'<span class="wmeta na">غير متوفر</span>':`<span class="wmeta">🏠 ${w.h} دج</span><span class="wmeta">🏢 ${w.o} دج</span>`}
+  </div>`;
+  grid.appendChild(c);
+});
+
+// Qty
+function changeQty(d){
+  const el=document.getElementById('qty');
+  let v=parseInt(el.textContent)+d;
+  if(v<1)v=1;if(v>99)v=99;
+  el.textContent=v;
+}
+
+// Accordion
+function toggleAcc(btn){
+  const content=btn.nextElementSibling;
+  const icon=btn.querySelector('.acc-icon');
+  const isOpen=content.classList.contains('open');
+  content.classList.toggle('open',!isOpen);
+  icon.classList.toggle('open',!isOpen);
+  icon.textContent=isOpen?'+':'−';
+}
+
+// Thumb
+function setThumb(el, src){
+  document.querySelectorAll('.thumb').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  const main=document.getElementById('mainImgEl');
+  if(main){main.src=src;main.style.display='block';}
+}
+
+// Delivery update
+function updateDelivery(){
+  const sel=document.getElementById('fwilaya').value;
+  const method=document.getElementById('fdelivery').value;
+  const qty=parseInt(document.getElementById('fqty').value)||1;
+  if(!sel)return;
+  const parts=sel.split('|');
+  const wilName=parts[1];
+  const time=parts[2];
+  const homePrice=parseInt(parts[3]);
+  const officePrice=parseInt(parts[4]);
+  const na=parts[5]==='na';
+  const ship=na?0:(method==='home'?homePrice:officePrice);
+  const product=2500*qty;
+  const total=na?product:product+ship;
+  document.getElementById('deliveryInfo').classList.add('show');
+  document.getElementById('dWilaya').textContent=wilName;
+  document.getElementById('dTime').textContent=na?'غير متوفر':time;
+  document.getElementById('dShip').textContent=na?'غير متوفر':(ship===0?'مجاناً':ship+' دج');
+  document.getElementById('sProduct').textContent=product+' دج';
+  document.getElementById('sShip').textContent=na?'غير متوفر':(ship===0?'مجاناً':ship+' دج');
+  document.getElementById('sTotal').textContent=na?'—':total+' دج';
+}
+
+// Scroll to order
+function scrollToOrder(){
+  document.getElementById('order-form').scrollIntoView({behavior:'smooth'});
+}
+
+// Submit
+function submitOrder(){
+  const name=document.getElementById('fname').value.trim();
+  const phone=document.getElementById('fphone').value.trim();
+  const wilaya=document.getElementById('fwilaya').value;
+  if(!name||!phone||!wilaya){
+    alert('يرجى ملء جميع الحقول المطلوبة');
+    return;
+  }
+  document.getElementById('successMsg').style.display='block';
+  document.querySelector('.btn-order').disabled=true;
+  document.querySelector('.btn-order').textContent='✅ تم تأكيد الطلب';
+  document.querySelector('.btn-order').style.background='#16a34a';
+  document.getElementById('successMsg').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
